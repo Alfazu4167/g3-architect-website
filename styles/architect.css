@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.font-work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+
+}
+
+
+/* shared styles */
+.display-flex{
+    display: flex;
+}
+/* dark03 */
+.text-gray{
+    color: #424242;
+}
+/* dark03 */
+.text-light-gay{
+    color: #727272;
+}
+
+.primary-btn{
+    background-color: #FF900E;
+    color: white;
+    border-radius: 8px;
+    padding: 20px 25px;
+    border: none;
+    box-shadow: 0px 4px 4px 10px rgba(0, 0, 0, 0.25)
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+/* main styles */
+
+/* navbar related styles */
+header{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+/* navber related styles */
+.navbar, .banner{
+    max-width: 1200px;
+    margin: 0 auto;
+   }
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar ul li{
+    list-style: none;
+}
+.navbar a{
+    text-decoration: none;
+    margin-right: 50px;
+
+}
+.navbar h2{
+    font-size: 3rem;
+    font-weight: 700;
+    color: #131313;
+}
+
+#login{
+    margin-right: 0;
+}
+/* banner related styles */
+.banner{
+    align-items: center;
+}
+.banner-content{
+    max-width: 860px;
+    margin: 0 auto ;
+    text-align: center;
+    margin-top: 130px;
+    margin-bottom: 50px;
+}
+
+.banner-title{
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    
+    /* text-align: center; */
+}
+.banner img{
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 30px;
+}
+
+/* responsive meda query */
+@media screen and (max-width:576px) {
+    .navbar, .nav-links{
+        flex-direction: column;
+    }
+    
+}
